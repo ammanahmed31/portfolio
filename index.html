@@ -1,0 +1,532 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+  <title>Amman Ahmed — Senior Mobile App Developer</title>
+  <meta name="description" content="Amman Ahmed — Senior Mobile App Developer & Flutter specialist. I build apps millions rely on every single day. Clean architecture, iOS & Android, shipped at scale." />
+  <meta name="author" content="Amman Ahmed" />
+  <meta name="theme-color" content="#0A0A0B" />
+
+  <!-- Open Graph -->
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="Amman Ahmed — Senior Mobile App Developer" />
+  <meta property="og:description" content="I build apps millions rely on every single day. Senior Flutter Developer · iOS & Android · Clean Architecture." />
+  <meta property="og:locale" content="en_US" />
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=Inter:wght@300;400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" />
+
+  <link rel="stylesheet" href="css/styles.css" />
+
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Crect width='100' height='100' fill='%230A0A0B'/%3E%3Ctext x='50' y='70' font-size='62' font-family='Georgia,serif' font-weight='700' fill='%23F5E642' text-anchor='middle'%3EA%3C/text%3E%3C/svg%3E" />
+</head>
+<body>
+
+  <!-- ───────────────── Preloader / intro ───────────────── -->
+  <div class="preloader" id="preloader" aria-hidden="true">
+    <div class="preloader-inner">
+      <span class="preloader-name">AMMAN AHMED</span>
+      <span class="preloader-count"><span id="preloaderNum">0</span><span class="preloader-pct">%</span></span>
+    </div>
+    <div class="preloader-bar"><span id="preloaderBar"></span></div>
+  </div>
+
+  <!-- ───────────────── Custom cursor ───────────────── -->
+  <div class="cursor" id="cursor" aria-hidden="true">
+    <div class="cursor-dot" id="cursorDot"></div>
+    <div class="cursor-ring" id="cursorRing"><span class="cursor-label" id="cursorLabel"></span></div>
+  </div>
+
+  <!-- ───────────────── Scroll progress ───────────────── -->
+  <div class="progress" id="progress"></div>
+
+  <!-- cursor-following case preview -->
+  <div class="work-preview" id="workPreview" aria-hidden="true">
+    <div class="wp-tilt" id="wpTilt">
+      <div class="wp-card" id="wpCard">
+        <div class="wp-art" id="wpArt"></div>
+        <span class="wp-tag" id="wpTag">CASE</span>
+        <span class="wp-name" id="wpName">Project</span>
+      </div>
+    </div>
+  </div>
+
+  <!-- ───────────────── NAV ───────────────── -->
+  <nav class="nav" id="nav">
+    <a href="#top" class="nav-brand" data-cursor="link">
+      <span class="nav-brand-mark">✦</span> AMMAN<span class="nav-brand-dot">.</span>
+    </a>
+    <div class="nav-right">
+      <div class="nav-links">
+        <a href="#work" class="nav-link" data-nav="work">Work</a>
+        <a href="#services" class="nav-link" data-nav="services">Services</a>
+        <a href="#about" class="nav-link" data-nav="about">About</a>
+        <a href="#contact" class="nav-link" data-nav="contact">Contact</a>
+      </div>
+      <a href="#contact" class="pill pill-yellow magnetic" data-cursor="link">Hire me <span class="pill-arrow">→</span></a>
+      <button class="nav-toggle" id="navToggle" aria-label="Toggle menu" aria-expanded="false">
+        <span></span><span></span>
+      </button>
+    </div>
+  </nav>
+
+  <!-- mobile menu -->
+  <div class="mobile-menu" id="mobileMenu" aria-hidden="true">
+    <a href="#work" class="mobile-link"><span class="mobile-num">01</span> Work</a>
+    <a href="#services" class="mobile-link"><span class="mobile-num">02</span> Services</a>
+    <a href="#experience" class="mobile-link"><span class="mobile-num">03</span> Experience</a>
+    <a href="#about" class="mobile-link"><span class="mobile-num">04</span> About</a>
+    <a href="#reviews" class="mobile-link"><span class="mobile-num">05</span> Reviews</a>
+    <a href="#contact" class="mobile-link"><span class="mobile-num">06</span> Contact</a>
+  </div>
+
+  <main id="main">
+
+  <!-- ───────────────── HERO ───────────────── -->
+  <header class="hero" id="top" data-screen-label="Hero">
+    <div class="hero-grain"></div>
+    <div class="hero-glow" id="heroGlow"></div>
+    <div class="hero-visual" id="heroVisual" aria-hidden="true">
+      <div class="hero-visual-glow"></div>
+      <canvas id="heroCanvas"></canvas>
+    </div>
+    <div class="wrap">
+      <div class="hero-tag">
+        <span class="sticky label-num">[ 01 ]</span>
+        <span class="hero-tag-status"><span class="status-dot"></span> Available for new roles · Q3 2026</span>
+      </div>
+      <h1 class="hero-title">
+        <span class="line"><span>I build apps</span></span>
+        <span class="line"><span class="it">millions rely on</span></span>
+        <span class="line"><span class="yl">every single day.</span></span>
+      </h1>
+      <p class="hero-sub">Senior Flutter Developer · 4+ Years · iOS &amp; Android · Clean, modular architecture that ships fast and lasts.</p>
+      <div class="hero-ctas">
+        <a href="#work" class="pill pill-yellow magnetic" data-cursor="link">View my work <span class="pill-arrow">↓</span></a>
+        <a href="https://drive.google.com/file/d/1Z_uYaGsxMQECmbQCg_6XUMXWbphk5kVH/view?usp=sharing" target="_blank" rel="noopener" class="pill pill-ghost magnetic" data-cursor="link">Download CV <span class="pill-arrow">→</span></a>
+      </div>
+      <div class="statbar">
+        <div class="stat">
+          <span class="stat-num" data-count="4" data-suffix="+">0</span>
+          <span class="stat-label">Years experience</span>
+        </div>
+        <div class="stat">
+          <span class="stat-num" data-count="12" data-suffix="+">0</span>
+          <span class="stat-label">Apps shipped</span>
+        </div>
+        <div class="stat">
+          <span class="stat-num" data-count="3" data-suffix="M+">0</span>
+          <span class="stat-label">Users reached</span>
+        </div>
+        <div class="stat">
+          <span class="stat-num" data-count="3" data-suffix="">0</span>
+          <span class="stat-label">Companies</span>
+        </div>
+      </div>
+    </div>
+    <a href="#work" class="hero-scroll" aria-label="Scroll to work">
+      <span class="hero-scroll-line"></span>
+      <span class="hero-scroll-text">Scroll</span>
+    </a>
+  </header>
+
+  <!-- ───────────────── MARQUEE ───────────────── -->
+  <div class="marquee" aria-hidden="true">
+    <div class="marquee-track">
+      <span>Flutter</span><span class="dot">✦</span><span>Dart</span><span class="dot">✦</span><span>Bloc</span><span class="dot">✦</span><span>GetX</span><span class="dot">✦</span><span>Clean Architecture</span><span class="dot">✦</span><span>Firebase</span><span class="dot">✦</span><span>REST APIs</span><span class="dot">✦</span><span>Node.js</span><span class="dot">✦</span><span>SQLite</span><span class="dot">✦</span><span>Hive</span><span class="dot">✦</span><span>CI / CD</span><span class="dot">✦</span><span>Stripe</span><span class="dot">✦</span>
+      <span>Flutter</span><span class="dot">✦</span><span>Dart</span><span class="dot">✦</span><span>Bloc</span><span class="dot">✦</span><span>GetX</span><span class="dot">✦</span><span>Clean Architecture</span><span class="dot">✦</span><span>Firebase</span><span class="dot">✦</span><span>REST APIs</span><span class="dot">✦</span><span>Node.js</span><span class="dot">✦</span><span>SQLite</span><span class="dot">✦</span><span>Hive</span><span class="dot">✦</span><span>CI / CD</span><span class="dot">✦</span><span>Stripe</span><span class="dot">✦</span>
+    </div>
+  </div>
+
+  <!-- ───────────────── WORK ───────────────── -->
+  <section class="block" id="work" data-screen-label="Selected Work">
+    <div class="wrap">
+      <div class="section-head reveal">
+        <span class="sticky label-num">[ 02 ]</span>
+        <h2 class="h-display">Selected <span class="yl">work.</span></h2>
+        <span class="eyebrow">2021 — 2025 / Shipped at scale</span>
+      </div>
+
+      <div class="worklist" id="worklist">
+        <article class="project reveal" data-name="Mawaqit" data-tag="Islamic &amp; Lifestyle" data-art="a" data-cursor="view" data-href="https://play.google.com/store/apps/details?id=com.kanout.mawaqit">
+          <span class="project-num">01</span>
+          <div class="project-body">
+            <h3 class="project-name">Mawaqit</h3>
+            <div class="project-chips">
+              <span class="chip">Flutter</span>
+              <span class="chip">iOS &amp; Android</span>
+              <span class="chip">2023</span>
+              <span class="chip">Islamic &amp; Lifestyle</span>
+            </div>
+            <p class="project-desc">A global Islamic super-app — Quran, Hadith, Qiblah compass, and a live mosque ecosystem used by millions of Muslims worldwide.</p>
+            <span class="sticky project-metric">50% UX improvement · 2 App Store launches</span>
+            <div class="project-stores">
+              <a class="store" href="https://apps.apple.com/fr/app/mawaqit-horaires-de-pri%C3%A8re/id1460522683" target="_blank" rel="noopener" data-cursor="link">App Store ↗</a>
+              <a class="store" href="https://play.google.com/store/apps/details?id=com.kanout.mawaqit" target="_blank" rel="noopener" data-cursor="link">Google Play ↗</a>
+            </div>
+          </div>
+          <span class="project-arrow">↗</span>
+        </article>
+
+        <article class="project reveal" data-name="EGO" data-tag="Fashion &amp; E-commerce" data-art="b" data-cursor="view" data-href="https://apps.apple.com/pk/app/ego-womens-clothing-shoes/id6451486514">
+          <span class="project-num">02</span>
+          <div class="project-body">
+            <h3 class="project-name">EGO</h3>
+            <div class="project-chips">
+              <span class="chip">Flutter</span>
+              <span class="chip">iOS</span>
+              <span class="chip">2023</span>
+              <span class="chip">Fashion &amp; E-commerce</span>
+            </div>
+            <p class="project-desc">Redesigned and re-architected a fashion e-commerce app — feature-first modularity lifted satisfaction scores 60% and performance by 30%.</p>
+            <span class="sticky project-metric">30% faster · 60% higher satisfaction</span>
+            <div class="project-stores">
+              <a class="store" href="https://apps.apple.com/pk/app/ego-womens-clothing-shoes/id6451486514" target="_blank" rel="noopener" data-cursor="link">App Store ↗</a>
+            </div>
+          </div>
+          <span class="project-arrow">↗</span>
+        </article>
+
+        <article class="project reveal" data-name="Ignite" data-tag="POS &amp; Retail" data-art="c" data-cursor="view" data-href="https://play.google.com/store/apps/details?id=com.ignitehq.app&amp;hl=en">
+          <span class="project-num">03</span>
+          <div class="project-body">
+            <h3 class="project-name">Ignite <span class="project-name-alt">| تیانجا</span></h3>
+            <div class="project-chips">
+              <span class="chip">Flutter</span>
+              <span class="chip">iOS &amp; Android</span>
+              <span class="chip">2022–2024</span>
+              <span class="chip">POS &amp; Retail</span>
+            </div>
+            <p class="project-desc">An offline-first POS system with automatic backend sync, multi-gateway payments (Stripe, PayTabs), and multi-device receipt printing for merchants.</p>
+            <span class="sticky project-metric">40% better transaction reliability</span>
+            <div class="project-stores">
+              <a class="store" href="https://apps.apple.com/pk/app/ignite-%D8%A7%D8%AC%D9%86%D8%A7%D9%8A%D8%AA/id1641743448" target="_blank" rel="noopener" data-cursor="link">App Store ↗</a>
+              <a class="store" href="https://play.google.com/store/apps/details?id=com.ignitehq.app&amp;hl=en" target="_blank" rel="noopener" data-cursor="link">Google Play ↗</a>
+            </div>
+          </div>
+          <span class="project-arrow">↗</span>
+        </article>
+
+        <article class="project reveal" data-name="One Biz" data-tag="Merchant SaaS" data-art="d" data-cursor="view" data-href="https://play.google.com/store/apps/details?id=com.oneapp.manager&amp;hl=en">
+          <span class="project-num">04</span>
+          <div class="project-body">
+            <h3 class="project-name">One Biz <span class="project-name-alt">| زب نو</span></h3>
+            <div class="project-chips">
+              <span class="chip">Flutter</span>
+              <span class="chip">iOS &amp; Android</span>
+              <span class="chip">2024</span>
+              <span class="chip">Merchant SaaS</span>
+            </div>
+            <p class="project-desc">A unified merchant platform — inventory, bookings, payments, and real-time analytics in one app, connecting businesses to a consumer marketplace.</p>
+            <span class="sticky project-metric">Live on Play Store &amp; App Store</span>
+            <div class="project-stores">
+              <a class="store" href="https://apps.apple.com/pk/app/one-biz-%D9%88%D9%86-%D8%A8%D8%B2/id1611895396" target="_blank" rel="noopener" data-cursor="link">App Store ↗</a>
+              <a class="store" href="https://play.google.com/store/apps/details?id=com.oneapp.manager&amp;hl=en" target="_blank" rel="noopener" data-cursor="link">Google Play ↗</a>
+            </div>
+          </div>
+          <span class="project-arrow">↗</span>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- ───────────────── SERVICES ───────────────── -->
+  <section class="block" id="services" data-screen-label="Services">
+    <div class="wrap">
+      <div class="section-head reveal">
+        <span class="sticky label-num">[ 03 ]</span>
+        <h2 class="h-display">What I <span class="yl">do.</span></h2>
+        <span class="eyebrow">Capabilities / End to end</span>
+      </div>
+
+      <div class="services">
+        <article class="service reveal" data-cursor="">
+          <span class="service-num">01</span>
+          <h3 class="service-title">Mobile App Development</h3>
+          <p class="service-desc">Cross-platform iOS &amp; Android apps built with Flutter — pixel-perfect from Figma, 60fps smooth, and ready for the store.</p>
+          <ul class="service-list">
+            <li>Flutter &amp; Dart</li>
+            <li>Responsive, adaptive UI</li>
+            <li>Animations &amp; micro-interactions</li>
+          </ul>
+        </article>
+
+        <article class="service reveal">
+          <span class="service-num">02</span>
+          <h3 class="service-title">Architecture &amp; Code Quality</h3>
+          <p class="service-desc">Clean, modular, testable codebases that scale without drama. Feature-first structure, clear boundaries, no spaghetti.</p>
+          <ul class="service-list">
+            <li>Clean Architecture</li>
+            <li>State management (Bloc / Riverpod)</li>
+            <li>Unit &amp; widget testing</li>
+          </ul>
+        </article>
+
+        <article class="service reveal">
+          <span class="service-num">03</span>
+          <h3 class="service-title">Performance &amp; Reliability</h3>
+          <p class="service-desc">Cold-start times, frame rates, offline resilience — I obsess over the details users feel but never see.</p>
+          <ul class="service-list">
+            <li>Profiling &amp; optimization</li>
+            <li>Offline-first &amp; sync</li>
+            <li>Crash-free at scale</li>
+          </ul>
+        </article>
+
+        <article class="service reveal">
+          <span class="service-num">04</span>
+          <h3 class="service-title">Delivery &amp; Leadership</h3>
+          <p class="service-desc">From CI/CD pipelines to mentoring juniors — I help teams ship faster and raise the quality bar across the board.</p>
+          <ul class="service-list">
+            <li>CI / CD &amp; release automation</li>
+            <li>Firebase &amp; backend integration</li>
+            <li>Team lead &amp; mentoring</li>
+          </ul>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- ───────────────── EXPERIENCE ───────────────── -->
+  <section class="block" id="experience" data-screen-label="Experience">
+    <div class="wrap">
+      <div class="section-head reveal">
+        <span class="sticky label-num">[ 04 ]</span>
+        <h2 class="h-display">Where I've <span class="yl">worked.</span></h2>
+        <span class="eyebrow">Experience / 2021 — Present</span>
+      </div>
+
+      <div class="timeline">
+        <article class="exp reveal">
+          <div class="exp-period"><span class="exp-dot"></span>May 2024 — Present</div>
+          <div class="exp-body">
+            <h3 class="exp-role">Senior Mobile App Developer</h3>
+            <div class="exp-company">TxLabz</div>
+            <ul class="exp-points">
+              <li>Delivered 5+ Flutter apps across Android &amp; iOS.</li>
+              <li>Worked on a large-scale e-commerce app with <strong>3M+ users</strong>.</li>
+              <li>Improved app performance by <strong>30%</strong> through code optimization.</li>
+              <li>Set up CI/CD pipelines with GitHub Actions &amp; Codemagic.</li>
+              <li>Integrated Firebase Crashlytics &amp; Sentry for stability; built responsive UIs from Figma using Clean Architecture.</li>
+            </ul>
+          </div>
+        </article>
+
+        <article class="exp reveal">
+          <div class="exp-period"><span class="exp-dot"></span>Oct 2022 — May 2024</div>
+          <div class="exp-body">
+            <h3 class="exp-role">Senior Mobile App Developer</h3>
+            <div class="exp-company">Ignite Solutions</div>
+            <ul class="exp-points">
+              <li>Led a team of junior developers with hands-on mentoring and code reviews.</li>
+              <li>Delivered 4+ production-grade apps across food, fitness, and salon booking.</li>
+              <li>Built a custom POS system with customer ledger, offline support, and receipt printing.</li>
+              <li>Created a restaurant app with reservations, map-based views, and online payments.</li>
+              <li>Developed a salon booking app with appointment scheduling and home services.</li>
+            </ul>
+          </div>
+        </article>
+
+        <article class="exp reveal">
+          <div class="exp-period"><span class="exp-dot"></span>Oct 2021 — Oct 2022</div>
+          <div class="exp-body">
+            <h3 class="exp-role">Mobile App Developer</h3>
+            <div class="exp-company">Schuja GmbH</div>
+            <ul class="exp-points">
+              <li>Collaborated with senior developers across multiple client projects, delivering on time and to a high standard.</li>
+              <li>Played a key role in shipping features for 3+ mobile apps.</li>
+              <li>Focused on UI implementation, foundational state management, and REST API integration.</li>
+              <li>Maintained responsive design standards and optimized compatibility across Android and iOS.</li>
+            </ul>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- ───────────────── ABOUT ───────────────── -->
+  <section class="block" id="about" data-screen-label="About">
+    <div class="wrap">
+      <div class="section-head reveal">
+        <span class="sticky label-num">[ 05 ]</span>
+        <span class="eyebrow">About / The person behind the apps</span>
+      </div>
+      <div class="about-grid">
+        <div class="about-left reveal">
+          <h2 class="h-display">Amman <span class="yl">Ahmed.</span></h2>
+          <p class="about-role">Senior Mobile Engineer · Flutter Specialist</p>
+          <div class="role-chips">
+            <span class="chip">Flutter Developer</span>
+            <span class="chip">Clean Architecture</span>
+            <span class="chip">iOS &amp; Android</span>
+            <span class="chip">Team Lead</span>
+            <span class="chip">CI/CD</span>
+            <span class="chip">Firebase</span>
+          </div>
+          <div class="about-philo">
+            <p>I believe great mobile apps are invisible — they just work, every time, without friction. My approach starts with architecture: clean, modular, testable code that scales without drama.</p>
+            <p>From Figma to the App Store, I obsess over the details — frame rates, cold-start times, offline resilience — because the users who trust your app deserve nothing less. I've led junior teams, set up CI/CD pipelines, and shipped across food, fitness, retail, and religion. The through-line is always the same: build it right, ship it fast, make it last.</p>
+          </div>
+          <p class="coords"><span class="coords-pin">◎</span> 31.5204° N · 74.3587° E — Lahore, Pakistan</p>
+        </div>
+        <div class="about-right reveal">
+          <div class="statgrid">
+            <div class="cell">
+              <div class="cell-num"><span data-count="3">0</span>+ <span class="yl">Years</span></div>
+              <div class="cell-label">Professional experience</div>
+            </div>
+            <div class="cell">
+              <div class="cell-num"><span data-count="13">0</span>+ <span class="yl">Apps</span></div>
+              <div class="cell-label">Shipped to production</div>
+            </div>
+            <div class="cell">
+              <div class="cell-num"><span class="yl"><span data-count="3">0</span>M+</span></div>
+              <div class="cell-label">Users reached across apps</div>
+            </div>
+            <div class="cell">
+              <div class="cell-num"><span data-count="3">0</span> <span class="yl">Companies</span></div>
+              <div class="cell-label">Roles across the industry</div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="about-extra">
+        <div class="extra-col reveal">
+          <h3 class="extra-head"><span class="extra-bullet">✦</span> Education</h3>
+          <ul class="extra-list">
+            <li>
+              <span class="extra-title">BS Computer Science</span>
+              <span class="extra-meta">Virtual University of Pakistan · 2020 — 2024</span>
+            </li>
+            <li>
+              <span class="extra-title">ICS — Intermediate of Computer Science</span>
+              <span class="extra-meta">Punjab College, Lahore · 2018 — 2020</span>
+            </li>
+          </ul>
+        </div>
+        <div class="extra-col reveal">
+          <h3 class="extra-head"><span class="extra-bullet">✦</span> Languages</h3>
+          <ul class="extra-list">
+            <li><span class="extra-title">Urdu</span><span class="extra-meta">Native</span></li>
+            <li><span class="extra-title">English</span><span class="extra-meta">Professional</span></li>
+            <li><span class="extra-title">German</span><span class="extra-meta">Beginner</span></li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ───────────────── REVIEWS ───────────────── -->
+  <section class="block" id="reviews" data-screen-label="Reviews">
+    <div class="wrap">
+      <div class="section-head reveal">
+        <span class="sticky label-num">[ 06 ]</span>
+        <h2 class="h-display">Voices from the <span class="yl">team.</span></h2>
+        <span class="eyebrow">Reviews / What colleagues say</span>
+      </div>
+      <div class="reviews">
+        <figure class="review reveal">
+          <div class="review-stars">★★★★★</div>
+          <blockquote class="review-quote">Amman rewrote the architecture of our flagship app from the ground up while the product was live — zero downtime, 30% faster, and the codebase finally made sense. Genuinely one of the most technically sharp Flutter developers I've worked with.</blockquote>
+          <figcaption class="review-cap">
+            <span class="review-name">Bilal Tariq</span>
+            <span class="review-role">Engineering Manager · TxLabz</span>
+          </figcaption>
+        </figure>
+        <figure class="review reveal">
+          <div class="review-stars">★★★★★</div>
+          <blockquote class="review-quote">He didn't just write features — he owned them. From mentoring junior devs to setting up our entire CI/CD pipeline, Amman raised the bar for the whole team. The POS app he built is still our most robust product in production.</blockquote>
+          <figcaption class="review-cap">
+            <span class="review-name">Sara Khan</span>
+            <span class="review-role">Product Lead · Ignite Solutions</span>
+          </figcaption>
+        </figure>
+        <figure class="review reveal">
+          <div class="review-stars">★★★★★</div>
+          <blockquote class="review-quote">What stood out about Amman was how he balanced speed with quality. He built responsive, pixel-perfect UIs from Figma files while simultaneously handling state management and API integration — and still found time to help others.</blockquote>
+          <figcaption class="review-cap">
+            <span class="review-name">Lukas Weber</span>
+            <span class="review-role">Senior Developer · Schuja GmbH</span>
+          </figcaption>
+        </figure>
+      </div>
+    </div>
+  </section>
+
+  <!-- ───────────────── CONTACT ───────────────── -->
+  <section class="block contact-block" id="contact" data-screen-label="Contact">
+    <div class="wrap">
+      <div class="section-head reveal">
+        <span class="sticky label-num">[ 07 ]</span>
+        <span class="eyebrow">Contact / Let's talk</span>
+      </div>
+      <h2 class="h-display contact-title reveal is-mask">
+        <span class="line"><span>Let's build</span></span>
+        <span class="line"><span class="yl">something.</span></span>
+      </h2>
+      <p class="contact-sub reveal">Open to senior Flutter roles, contract work, and interesting mobile products. I reply within 24 hours.</p>
+      <div class="contact-links reveal">
+        <a href="mailto:ammanahmed3016@gmail.com" class="contact-link" data-cursor="link">ammanahmed3016@gmail.com <span class="cl-arrow">→</span></a>
+        <a href="tel:+923254411411" class="contact-link" data-cursor="link">+92 325 4411411 <span class="cl-arrow">→</span></a>
+        <a href="https://www.linkedin.com/in/amman-ahmed-720107228/" target="_blank" rel="noopener" class="contact-link" data-cursor="link">LinkedIn <span class="cl-arrow">↗</span></a>
+        <a href="https://github.com/ammanahmed31" target="_blank" rel="noopener" class="contact-link" data-cursor="link">GitHub <span class="cl-arrow">↗</span></a>
+      </div>
+      <div class="reveal">
+        <span class="sticky avail">✦ Available for new roles · Q3 2026</span>
+      </div>
+      <p class="contact-meta reveal">31.5204° N · 74.3587° E · Lahore, Pakistan<br />+92 325 4411411 · ammanahmed3016@gmail.com</p>
+    </div>
+  </section>
+
+  </main>
+
+  <!-- ───────────────── Floating contact dock ───────────────── -->
+  <div class="float-dock" aria-label="Quick contact">
+    <a class="dock-btn" href="https://wa.me/923254411411" target="_blank" rel="noopener" data-cursor="link" aria-label="WhatsApp" title="WhatsApp">
+      <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm0 18a8 8 0 0 1-4.1-1.1l-.3-.2-3 .8.8-2.9-.2-.3A8 8 0 1 1 12 20zm4.4-5.6c-.2-.1-1.4-.7-1.6-.8-.2-.1-.4-.1-.5.1l-.7.9c-.1.2-.3.2-.5.1a6.6 6.6 0 0 1-3.3-2.9c-.1-.2 0-.4.1-.5l.4-.5c.1-.1.1-.3 0-.4l-.7-1.7c-.2-.5-.4-.4-.5-.4h-.5c-.2 0-.4.1-.6.3-.2.2-.8.8-.8 1.9s.8 2.2.9 2.4c.1.2 1.7 2.7 4.2 3.7 1.6.6 2.2.7 2.9.6.5-.1 1.4-.6 1.6-1.1.2-.6.2-1 .1-1.1z"/></svg>
+    </a>
+    <a class="dock-btn" href="mailto:ammanahmed3016@gmail.com" data-cursor="link" aria-label="Email" title="Email">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/></svg>
+    </a>
+    <a class="dock-btn" href="https://www.linkedin.com/in/amman-ahmed-720107228/" target="_blank" rel="noopener" data-cursor="link" aria-label="LinkedIn" title="LinkedIn">
+      <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M4.98 3.5a2 2 0 1 1 0 4 2 2 0 0 1 0-4zM3 9h4v12H3zM10 9h3.8v1.7h.1c.5-1 1.8-2 3.7-2 4 0 4.7 2.6 4.7 6V21h-4v-5.3c0-1.3 0-2.9-1.8-2.9s-2 1.4-2 2.8V21h-4z"/></svg>
+    </a>
+    <a class="dock-btn" href="https://github.com/ammanahmed31" target="_blank" rel="noopener" data-cursor="link" aria-label="GitHub" title="GitHub">
+      <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2a10 10 0 0 0-3.2 19.5c.5.1.7-.2.7-.5v-1.7c-2.8.6-3.4-1.3-3.4-1.3-.4-1.2-1.1-1.5-1.1-1.5-.9-.6.1-.6.1-.6 1 .1 1.5 1 1.5 1 .9 1.6 2.4 1.1 3 .8 0-.6.3-1.1.6-1.3-2.2-.300000000000004-4.6-1.1-4.6-4.9 0-1.1.4-2 1-2.7-.1-.3-.4-1.3.1-2.7 0 0 .8-.3 2.7 1a9.4 9.4 0 0 1 5 0c1.9-1.3 2.7-1 2.7-1 .5 1.4.2 2.4.1 2.7.6.7 1 1.6 1 2.7 0 3.8-2.4 4.6-4.6 4.9.4.3.7.9.7 1.8v2.7c0 .3.2.6.7.5A10 10 0 0 0 12 2z"/></svg>
+    </a>
+  </div>
+
+  <!-- ───────────────── FOOTER ───────────────── -->
+  <footer class="footer">
+    <div class="wrap">
+      <span class="footer-copy">© 2026 Amman Ahmed · Senior Mobile Engineer · Built with Flutter-grade precision.</span>
+      <div class="footer-links">
+        <a href="https://github.com/ammanahmed31" target="_blank" rel="noopener" data-cursor="link">GitHub</a>
+        <a href="https://www.linkedin.com/in/amman-ahmed-720107228/" target="_blank" rel="noopener" data-cursor="link">LinkedIn</a>
+        <a href="mailto:ammanahmed3016@gmail.com" data-cursor="link">Email</a>
+        <a href="#top" class="footer-top" data-cursor="link">Back to top ↑</a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Independent fail-safe: if main.js fails to load/run, after 2.5s this
+       dismisses the preloader, shows the hero, reveals all sections, and
+       finalizes the counters — so the page can never stay blank or stuck. -->
+  <script>setTimeout(function(){
+    if(window.__revealReady)return;
+    document.body.classList.add('loaded');
+    var p=document.getElementById('preloader');if(p)p.classList.add('done');
+    var e=document.querySelectorAll('.reveal:not(.in)');for(var i=0;i<e.length;i++){e[i].classList.add('in');}
+    var c=document.querySelectorAll('[data-count]');for(var j=0;j<c.length;j++){c[j].textContent=c[j].getAttribute('data-count')+(c[j].getAttribute('data-suffix')||'');}
+  },2500);</script>
+
+  <!-- Three.js for the hero 3D visual. Loads before main.js; if it fails,
+       main.js detects the missing global and the CSS glow remains as fallback. -->
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>
